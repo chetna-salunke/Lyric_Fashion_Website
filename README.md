@@ -27,21 +27,6 @@ The goal was to keep the design simple, modern, and easy to use while making sur
 - CSS3
 - Figma
 
-## Project Structure
-    
-The project is divided into reusable React components to make the code easier to manage and update.
-
-```text
-src/
-├── components/
-├── context/
-├── data/
-├── pages/
-├── utils/
-├── App.js
-└── main.jsx
-```
-
 ## Future Improvements
 
 Some things I would like to add in the future:
