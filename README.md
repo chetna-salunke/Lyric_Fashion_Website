@@ -35,7 +35,7 @@ Some things I would like to add in the future:
 - Payment integration
 - Wishlist functionality
 
-##Live Demo
+#Live Demo
 
 https://heroic-crisp-f8d5b7.netlify.app/
 
