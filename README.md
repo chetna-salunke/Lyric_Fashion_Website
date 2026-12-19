@@ -21,11 +21,7 @@ The goal was to keep the design simple, modern, and easy to use while making sur
 
 ## Tech Stack
 
-- React.js
-- JavaScript
-- HTML5
-- CSS3
-- Figma
+- React.js, JavaScript, HTML5, CSS3, Figma
 
 ## Future Improvements
 
@@ -38,4 +34,8 @@ Some things I would like to add in the future:
 - Backend and database integration
 - Payment integration
 - Wishlist functionality
+
+##Live Demo
+
+https://heroic-crisp-f8d5b7.netlify.app/
 
